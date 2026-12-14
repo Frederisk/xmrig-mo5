@@ -3,7 +3,7 @@ name: Create release and build artifacts
 on:
   push:
     tags:
-      - 'v*'
+      - 'v*rwfh'
 
 permissions:
   contents: write
